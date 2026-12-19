@@ -114,3 +114,7 @@ dotnet run --project BenjaminBiber.DynamicInput.TestServer
 - Validierungsausgabe über `EditContext`
 
 Beiträge und Vorschläge sind willkommen!
+
+## Lizenz
+
+MIT – siehe [LICENSE](LICENSE).
